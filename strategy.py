@@ -225,7 +225,7 @@ def format_table(table):
             if pd.isna(v):
                 out.loc[row, col] = "n/a"  # IR of the 60/40 against itself
             elif row in pct_rows:
-                out.loc[row, col] = f"{100 * v:.2f}%"
+                out.loc[row, col] = f"{round(100 * v, 2) + 0.0:.2f}%"
             else:
                 out.loc[row, col] = f"{v:.2f}"
     return out
