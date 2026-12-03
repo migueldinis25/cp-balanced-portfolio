@@ -1,4 +1,4 @@
-"""
+""
 strategy.py - calculation engine of the Diversified Balanced Portfolio app.
 
 2270 Financial Modelling (Nova SBE) - Group CP.
@@ -14,7 +14,7 @@ import pandas as pd  # monthly time series and tables
 import yfinance as yf  # Yahoo Finance API
 
 # ---------------------------------------------------------------------------
-# Settings: identical to Section 1 of the notebook (team plan, Section 3.1)
+# Settings: identical to Section 1 of the notebook
 # ---------------------------------------------------------------------------
 START = "2005-01-01"  # first price month (returns start Feb 2005)
 END = "2026-11-01"  # exclusive end date -> last price month = Oct 2026
@@ -191,7 +191,7 @@ def perf_stats(port, bench, rf):  # performance measures for one monthly return 
     cagr = values[-1] ** (12 / len(port)) - 1  # compound annual growth rate
     return pd.Series({"Ann. return": ann_ret, "Ann. volatility": ann_vol, "Sharpe": sharpe,
                       "Beta": beta, "Alpha (ann.)": alpha_ann, "Information ratio": ir,
-                      "Max drawdown": max_dd, "CAGR": cagr})  # one labelled Series, as in the spec
+                      "Max drawdown": max_dd, "CAGR": cagr})  # one labelled Series
 
 # ---------------------------------------------------------------------------
 # Helpers used only by the app (they only call the functions above)
