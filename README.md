@@ -2,7 +2,7 @@
 
 Companion app to the investor prospectus of **group CP** for *2270 Financial Modelling* (Nova SBE, 2026).
 
-**Live app:** APP_URL_HERE
+**Live app:** https://cp-balanced-portfolio.streamlit.app
 
 The app backtests the Diversified Balanced Portfolio (40% SPY, 20% EFA, 30% AGG, 10% GLD, quarterly rebalancing, 10 bps transaction costs) against a 60/40 benchmark (60% SPY, 40% AGG, monthly rebalanced, no costs) and SPY, on monthly data from February 2005 to October 2026.
 
@@ -34,8 +34,8 @@ The app shows the growth of 1 for the strategy, the 60/40 and SPY (all starting 
 ## Run locally
 
 ```bash
-git clone GITHUB_URL_HERE
-cd <repository folder>
+git clone https://github.com/migueldinis25/cp-balanced-portfolio.git
+cd cp-balanced-portfolio
 pip install -r requirements.txt
 streamlit run app.py
 ```
