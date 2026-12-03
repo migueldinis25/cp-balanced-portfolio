@@ -1,4 +1,4 @@
-""
+"""
 strategy.py - calculation engine of the Diversified Balanced Portfolio app.
 
 2270 Financial Modelling (Nova SBE) - Group CP.
